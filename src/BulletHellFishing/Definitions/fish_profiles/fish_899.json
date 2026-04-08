@@ -1,0 +1,57 @@
+{
+  "FishKey": "fish:899",
+  "Match": {
+    "FishId": "899",
+    "QualifiedItemId": null,
+    "Aliases": [
+      "(O)899"
+    ]
+  },
+  "SuccessScore": 200,
+  "FailureScore": -70,
+  "Bpm": 151.0,
+  "BeatDivision": null,
+  "MusicTrack": null,
+  "MusicAsset": "Assets/Music/151_The_clown_dances_in_the_dark.ogg",
+  "MusicDelayMs": null,
+  "Preset": "night",
+  "SetupIds": [
+    "angler"
+  ],
+  "SpecialTriggers": [
+    {
+      "Id": "angler_mid_burst",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 100
+        }
+      ],
+      "SetupIds": [
+        "angler_burst"
+      ],
+      "RunMode": "once"
+    },
+    {
+      "Id": "angler_finish_pressure",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 70
+        }
+      ],
+      "SetupIds": [
+        "angler_finish"
+      ],
+      "RunMode": "loop"
+    }
+  ]
+}

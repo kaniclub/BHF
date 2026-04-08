@@ -1,0 +1,167 @@
+{
+  "Id": "legend",
+  "Steps": [
+    {
+      "DurationSec": 4.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "random",
+        "Args": {
+          "Speed": 155.0,
+          "BehaviorSpeed": 1.0
+        }
+      },
+      "Blue": {
+        "BehaviorId": "random",
+        "Args": {
+          "BehaviorSpeed": 1.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "spiral",
+        "Args": {
+          "Density": 8.0,
+          "OrbSpeed": 1.05,
+          "BehaviorSpeed": 1.0,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": true,
+          "PhaseOffset": 215.0
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    },
+    {
+      "DurationSec": 1.5,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "random",
+        "Args": {
+          "Speed": 160.0,
+          "BehaviorSpeed": 1.1
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "ray",
+        "Args": {
+          "Density": 0.5000001,
+          "OrbSpeed": 0.049999963,
+          "BehaviorSpeed": 0.99999994,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 10.0,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    },
+    {
+      "DurationSec": 4.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "random",
+        "Args": {
+          "Speed": 152.0,
+          "BehaviorSpeed": 1.0
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 1.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "wave",
+        "Args": {
+          "Density": 0.99999994,
+          "OrbSpeed": 0.95,
+          "BehaviorSpeed": 3.9999974,
+          "Aim": "player",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

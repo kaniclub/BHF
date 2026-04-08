@@ -1,0 +1,104 @@
+{
+  "id": "behavior_floater",
+  "steps": [
+    {
+      "durationSec": 8.0,
+      "movement": {
+        "behaviorId": "patrol_pause",
+        "args": {
+          "speed": 145.0,
+          "behaviorSpeed": 1.0
+        }
+      },
+      "blue": {
+        "behaviorId": "aim",
+        "args": {
+          "behaviorSpeed": 1.0,
+          "beatCount": 8
+        }
+      },
+      "red": {
+        "behaviorId": "straight",
+        "args": {
+          "density": 0.95,
+          "orbSpeed": 0.95,
+          "behaviorSpeed": 0.85,
+          "aim": "player",
+          "rate": 1.0,
+          "homingEnabled": false,
+          "homingStrength": 0.0,
+          "homingDuration": 0.0,
+          "direction": 0.0,
+          "homingIgnoreRadius": 40.0,
+          "homingSpeedControl": 0.0
+        }
+      }
+    },
+    {
+      "durationSec": 8.0,
+      "movement": {
+        "behaviorId": "patrol_pause",
+        "args": {
+          "speed": 150.0,
+          "behaviorSpeed": 1.05
+        }
+      },
+      "blue": {
+        "behaviorId": "aim",
+        "args": {
+          "behaviorSpeed": 1.0,
+          "beatCount": 8
+        }
+      },
+      "red": {
+        "behaviorId": "curve_shot",
+        "args": {
+          "density": 1.05,
+          "orbSpeed": 1.05,
+          "behaviorSpeed": 1.0,
+          "aim": "player",
+          "rate": 1.0,
+          "homingEnabled": false,
+          "homingStrength": 0.0,
+          "homingDuration": 0.0,
+          "direction": 0.0,
+          "homingIgnoreRadius": 40.0,
+          "homingSpeedControl": 0.0
+        }
+      }
+    },
+    {
+      "durationSec": 8.0,
+      "movement": {
+        "behaviorId": "patrol_pause",
+        "args": {
+          "speed": 140.0,
+          "behaviorSpeed": 0.95
+        }
+      },
+      "blue": {
+        "behaviorId": "aim_wave",
+        "args": {
+          "behaviorSpeed": 0.95,
+          "beatCount": 16
+        }
+      },
+      "red": {
+        "behaviorId": "wave",
+        "args": {
+          "density": 0.8,
+          "orbSpeed": 0.85,
+          "behaviorSpeed": 0.85,
+          "aim": "direction",
+          "rate": 0.9,
+          "homingEnabled": false,
+          "homingStrength": 0.0,
+          "homingDuration": 0.0,
+          "direction": 0.0,
+          "homingIgnoreRadius": 40.0,
+          "homingSpeedControl": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "Id": "glacierfish_finish",
+  "Steps": [
+    {
+      "DurationSec": 30.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "none",
+        "Args": {
+          "Speed": 150.0,
+          "BehaviorSpeed": 1.05
+        }
+      },
+      "Blue": {
+        "BehaviorId": "random",
+        "Args": {
+          "BehaviorSpeed": 1.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "ring_cutter",
+        "Args": {
+          "Density": 2.9999983,
+          "OrbSpeed": 0.99999994,
+          "BehaviorSpeed": 0.99999994,
+          "Aim": "random",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0000002,
+          "FireDelay": null,
+          "InitialSpeed": 0.3,
+          "Acceleration": 1000.0,
+          "HomingEnabled": true,
+          "HomingStrength": 10.0,
+          "HomingDuration": 30.0,
+          "HomingStartDelay": 10.0,
+          "HomingIgnoreRadius": 0.0,
+          "HomingSpeedControl": 100.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "Id": "mutant_carp_burst",
+  "Steps": [
+    {
+      "DurationSec": 6.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "patrol",
+        "Args": {
+          "Speed": 300.0,
+          "BehaviorSpeed": 1.1
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "wall_bounce",
+        "Args": {
+          "Density": 1.35,
+          "OrbSpeed": 1.2,
+          "BehaviorSpeed": 1.15,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.05,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

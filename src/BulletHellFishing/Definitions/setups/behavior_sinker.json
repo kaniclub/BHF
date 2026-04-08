@@ -1,0 +1,113 @@
+{
+  "Id": "behavior_sinker",
+  "Steps": [
+    {
+      "DurationSec": 0.5,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "patrol_pause",
+        "Args": {
+          "Speed": 145.0,
+          "BehaviorSpeed": 1.0
+        }
+      },
+      "Blue": {
+        "BehaviorId": "aim_wave",
+        "Args": {
+          "BehaviorSpeed": 1.0,
+          "BeatCount": 4
+        }
+      },
+      "Red": {
+        "BehaviorId": "shotgun",
+        "Args": {
+          "Density": 2.999998,
+          "OrbSpeed": 0.49999988,
+          "BehaviorSpeed": 10.0,
+          "Aim": "direction",
+          "Direction": 180.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0,
+          "FireDelay": null,
+          "InitialSpeed": 0.2,
+          "Acceleration": 600.0,
+          "HomingEnabled": true,
+          "HomingStrength": 15.0,
+          "HomingDuration": 45.0,
+          "HomingStartDelay": 25.0,
+          "HomingIgnoreRadius": 10.0,
+          "HomingSpeedControl": 100.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    },
+    {
+      "DurationSec": 8.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "random",
+        "Args": {
+          "Speed": 200.0,
+          "BehaviorSpeed": 0.99999994
+        }
+      },
+      "Blue": {
+        "BehaviorId": "down",
+        "Args": {
+          "BehaviorSpeed": 1.0,
+          "BeatCount": 4
+        }
+      },
+      "Red": {
+        "BehaviorId": "straight",
+        "Args": {
+          "Density": 0.99999994,
+          "OrbSpeed": 1.4999995,
+          "BehaviorSpeed": 1.0,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.4999995,
+          "FireDelay": 50.0,
+          "InitialSpeed": 0.05,
+          "Acceleration": 0.0,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

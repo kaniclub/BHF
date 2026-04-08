@@ -1,0 +1,10 @@
+{
+  "Name": "Bullet-Hell Fishing",
+  "Author": "kaniclub",
+  "Version": "1.0.0",
+  "Description": "Replaces the fishing minigame with a bullet-hell action challenge.",
+  "UniqueID": "kaniclub.BulletHellFishing",
+  "EntryDll": "BulletHellFishing.dll",
+  "MinimumApiVersion": "4.1.0",
+  "UpdateKeys": [ "Nexus:44743" ]
+}

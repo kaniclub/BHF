@@ -1,0 +1,113 @@
+{
+  "Id": "crimsonfish_burst",
+  "Steps": [
+    {
+      "DurationSec": 0.5,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "none",
+        "Args": {
+          "Speed": 165.0,
+          "BehaviorSpeed": 1.15
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "ray",
+        "Args": {
+          "Density": 1.9999995,
+          "OrbSpeed": 0.05000001,
+          "BehaviorSpeed": 1.2,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.1,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": true,
+          "HomingStrength": 10.0,
+          "HomingDuration": 40.0,
+          "HomingStartDelay": 0.0,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 100.0,
+          "AlternateSweep": true,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    },
+    {
+      "DurationSec": 6.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "none",
+        "Args": {
+          "Speed": 165.0,
+          "BehaviorSpeed": 1.15
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "laser_telegraph",
+        "Args": {
+          "Density": 2.9999988,
+          "OrbSpeed": 8.0,
+          "BehaviorSpeed": 3.9999974,
+          "Aim": "player",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 0.6,
+          "FireDelay": 300.0,
+          "InitialSpeed": 0.25,
+          "Acceleration": 50.0,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": true,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

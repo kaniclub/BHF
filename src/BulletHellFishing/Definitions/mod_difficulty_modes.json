@@ -1,0 +1,145 @@
+{
+  "Format": 1,
+  "Modes": [
+    {
+      "Id": "easy",
+      "BlueOrbScoreGain": 15,
+      "DamagePenalty": 8,
+      "MissedBlueOrbPenalty": 0,
+      "BarrierDurationMs": 2500,
+      "BarrierCooldownMs": 7000,
+      "SetupIds": [],
+      "Wave": {
+        "BehaviorId": "none",
+        "Args": {
+          "Speed": 0.0,
+          "BehaviorSpeed": 0.0,
+          "MaxActiveCount": 0
+        }
+      },
+      "RodTuning": {
+        "Training": {
+          "WidthScale": 1.1,
+          "MoveSpeedScale": 0.96
+        },
+        "Fiberglass": {
+          "WidthScale": 1.06,
+          "MoveSpeedScale": 1.05
+        },
+        "Iridium": {
+          "WidthScale": 1.12,
+          "MoveSpeedScale": 1.1
+        },
+        "AdvancedIridium": {
+          "WidthScale": 1.18,
+          "MoveSpeedScale": 1.14
+        }
+      }
+    },
+    {
+      "Id": "normal",
+      "BlueOrbScoreGain": 10,
+      "DamagePenalty": 12,
+      "MissedBlueOrbPenalty": 0,
+      "BarrierDurationMs": 2000,
+      "BarrierCooldownMs": 8000,
+      "SetupIds": [],
+      "Wave": {
+        "BehaviorId": "left",
+        "Args": {
+          "Speed": 220.0,
+          "BehaviorSpeed": 0.0,
+          "MaxActiveCount": 2
+        }
+      },
+      "RodTuning": {
+        "Training": {
+          "WidthScale": 1.1,
+          "MoveSpeedScale": 0.96
+        },
+        "Fiberglass": {
+          "WidthScale": 1.06,
+          "MoveSpeedScale": 1.05
+        },
+        "Iridium": {
+          "WidthScale": 1.12,
+          "MoveSpeedScale": 1.1
+        },
+        "AdvancedIridium": {
+          "WidthScale": 1.18,
+          "MoveSpeedScale": 1.14
+        }
+      }
+    },
+    {
+      "Id": "hard",
+      "BlueOrbScoreGain": 10,
+      "DamagePenalty": 15,
+      "MissedBlueOrbPenalty": 0,
+      "BarrierDurationMs": 2000,
+      "BarrierCooldownMs": 10000,
+      "SetupIds": [],
+      "Wave": {
+        "BehaviorId": "both",
+        "Args": {
+          "Speed": 220.0,
+          "BehaviorSpeed": 0.0,
+          "MaxActiveCount": 3
+        }
+      },
+      "RodTuning": {
+        "Training": {
+          "WidthScale": 1.1,
+          "MoveSpeedScale": 0.96
+        },
+        "Fiberglass": {
+          "WidthScale": 1.06,
+          "MoveSpeedScale": 1.05
+        },
+        "Iridium": {
+          "WidthScale": 1.12,
+          "MoveSpeedScale": 1.1
+        },
+        "AdvancedIridium": {
+          "WidthScale": 1.18,
+          "MoveSpeedScale": 1.14
+        }
+      }
+    },
+    {
+      "Id": "hell",
+      "BlueOrbScoreGain": 10,
+      "DamagePenalty": 10,
+      "MissedBlueOrbPenalty": 8,
+      "BarrierDurationMs": 1500,
+      "BarrierCooldownMs": 12000,
+      "SetupIds": [],
+      "Wave": {
+        "BehaviorId": "both",
+        "Args": {
+          "Speed": 0.0,
+          "BehaviorSpeed": 0.0,
+          "MaxActiveCount": 0
+        }
+      },
+      "RodTuning": {
+        "Training": {
+          "WidthScale": 1.1,
+          "MoveSpeedScale": 0.96
+        },
+        "Fiberglass": {
+          "WidthScale": 1.06,
+          "MoveSpeedScale": 1.05
+        },
+        "Iridium": {
+          "WidthScale": 1.12,
+          "MoveSpeedScale": 1.1
+        },
+        "AdvancedIridium": {
+          "WidthScale": 1.18,
+          "MoveSpeedScale": 1.14
+        }
+      }
+    }
+  ]
+}

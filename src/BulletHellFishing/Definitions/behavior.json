@@ -1,0 +1,115 @@
+{
+  "Format": 1,
+  "Behaviors": [
+    {
+      "Id": "mixed",
+      "SuccessScore": 100,
+      "FailureScore": -80,
+      "Bpm": 148.0,
+      "MusicTrack": null,
+      "MusicAsset": "Assets/Music/148_Dream_diffuser.ogg",
+      "MusicDelayMs": null,
+      "Preset": "day",
+      "SetupIds": [
+        "behavior_mixed"
+      ],
+      "SpecialTriggers": null,
+      "Scaling": {
+        "MovementSpeedPerBand": 6.0,
+        "MovementBehaviorSpeedPerBand": 0.08,
+        "BlueBehaviorSpeedPerBand": 0.06,
+        "RedDensityPerBand": 0.1,
+        "RedOrbSpeedPerBand": 0.07,
+        "RedBehaviorSpeedPerBand": 0.06
+      }
+    },
+    {
+      "Id": "smooth",
+      "SuccessScore": 100,
+      "FailureScore": -80,
+      "Bpm": 148.0,
+      "MusicTrack": null,
+      "MusicAsset": "Assets/Music/148_Dream_diffuser.ogg",
+      "MusicDelayMs": null,
+      "Preset": "day",
+      "SetupIds": [
+        "behavior_smooth"
+      ],
+      "SpecialTriggers": null,
+      "Scaling": {
+        "MovementSpeedPerBand": 5.0,
+        "MovementBehaviorSpeedPerBand": 0.06,
+        "BlueBehaviorSpeedPerBand": 0.05,
+        "RedDensityPerBand": 0.08,
+        "RedOrbSpeedPerBand": 0.05,
+        "RedBehaviorSpeedPerBand": 0.05
+      }
+    },
+    {
+      "Id": "floater",
+      "SuccessScore": 100,
+      "FailureScore": -70,
+      "Bpm": 148.0,
+      "MusicTrack": null,
+      "MusicAsset": "Assets/Music/148_Dream_diffuser.ogg",
+      "MusicDelayMs": null,
+      "Preset": "day",
+      "SetupIds": [
+        "behavior_floater"
+      ],
+      "SpecialTriggers": null,
+      "Scaling": {
+        "MovementSpeedPerBand": 4.0,
+        "MovementBehaviorSpeedPerBand": 0.05,
+        "BlueBehaviorSpeedPerBand": 0.04,
+        "RedDensityPerBand": 0.08,
+        "RedOrbSpeedPerBand": 0.05,
+        "RedBehaviorSpeedPerBand": 0.05
+      }
+    },
+    {
+      "Id": "sinker",
+      "SuccessScore": 120,
+      "FailureScore": -95,
+      "Bpm": 148.0,
+      "MusicTrack": null,
+      "MusicAsset": "Assets/Music/148_Dream_diffuser.ogg",
+      "MusicDelayMs": null,
+      "Preset": "day",
+      "SetupIds": [
+        "behavior_sinker"
+      ],
+      "SpecialTriggers": null,
+      "Scaling": {
+        "MovementSpeedPerBand": 5.0,
+        "MovementBehaviorSpeedPerBand": 0.07,
+        "BlueBehaviorSpeedPerBand": 0.06,
+        "RedDensityPerBand": 0.1,
+        "RedOrbSpeedPerBand": 0.07,
+        "RedBehaviorSpeedPerBand": 0.07
+      }
+    },
+    {
+      "Id": "dart",
+      "SuccessScore": 100,
+      "FailureScore": -80,
+      "Bpm": 148.0,
+      "MusicTrack": null,
+      "MusicAsset": "Assets/Music/148_Dream_diffuser.ogg",
+      "MusicDelayMs": null,
+      "Preset": "day",
+      "SetupIds": [
+        "behavior_dart"
+      ],
+      "SpecialTriggers": null,
+      "Scaling": {
+        "MovementSpeedPerBand": 8.0,
+        "MovementBehaviorSpeedPerBand": 0.1,
+        "BlueBehaviorSpeedPerBand": 0.06,
+        "RedDensityPerBand": 0.12,
+        "RedOrbSpeedPerBand": 0.08,
+        "RedBehaviorSpeedPerBand": 0.08
+      }
+    }
+  ]
+}

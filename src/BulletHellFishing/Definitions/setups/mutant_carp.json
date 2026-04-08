@@ -1,0 +1,113 @@
+{
+  "Id": "mutant_carp",
+  "Steps": [
+    {
+      "DurationSec": 1.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "patrol",
+        "Args": {
+          "Speed": 300.0,
+          "BehaviorSpeed": 1.05
+        }
+      },
+      "Blue": {
+        "BehaviorId": "random",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 4
+        }
+      },
+      "Red": {
+        "BehaviorId": "gate",
+        "Args": {
+          "Density": 1.4999998,
+          "OrbSpeed": 0.5,
+          "BehaviorSpeed": 1.0,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": 0.0,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0000002,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    },
+    {
+      "DurationSec": 1.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "patrol",
+        "Args": {
+          "Speed": 300.0,
+          "BehaviorSpeed": 1.05
+        }
+      },
+      "Blue": {
+        "BehaviorId": "random",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 4
+        }
+      },
+      "Red": {
+        "BehaviorId": "wall_bounce",
+        "Args": {
+          "Density": 1.4999998,
+          "OrbSpeed": 0.5,
+          "BehaviorSpeed": 1.0,
+          "Aim": "direction",
+          "Direction": 0.0,
+          "CenterAngle": 180.0,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0,
+          "FireDelay": null,
+          "InitialSpeed": null,
+          "Acceleration": null,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": null,
+          "PhaseOffset": null
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

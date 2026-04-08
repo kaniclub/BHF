@@ -1,0 +1,59 @@
+{
+  "Id": "glacierfish_burst",
+  "Steps": [
+    {
+      "DurationSec": 6.0,
+      "Bpm": null,
+      "BeatDivision": null,
+      "MusicTrack": null,
+      "MusicAsset": null,
+      "Movement": {
+        "BehaviorId": "patrol_pause",
+        "Args": {
+          "Speed": 160.0,
+          "BehaviorSpeed": 1.1
+        }
+      },
+      "Blue": {
+        "BehaviorId": "none",
+        "Args": {
+          "BehaviorSpeed": 0.0,
+          "BeatCount": 8
+        }
+      },
+      "Red": {
+        "BehaviorId": "spiral",
+        "Args": {
+          "Density": 2.999986,
+          "OrbSpeed": 1.0000002,
+          "BehaviorSpeed": 8.000012,
+          "Aim": "random",
+          "Direction": 0.0,
+          "CenterAngle": null,
+          "StartAngle": null,
+          "EndAngle": null,
+          "Rate": 1.0000002,
+          "FireDelay": 0.0,
+          "InitialSpeed": 7.450581E-09,
+          "Acceleration": 50.0,
+          "HomingEnabled": false,
+          "HomingStrength": 0.0,
+          "HomingDuration": 0.0,
+          "HomingStartDelay": null,
+          "HomingIgnoreRadius": 40.0,
+          "HomingSpeedControl": 0.0,
+          "AlternateSweep": false,
+          "PhaseOffset": 0.0
+        }
+      },
+      "Wave": {
+        "BehaviorId": "",
+        "Args": {
+          "Speed": null,
+          "BehaviorSpeed": null,
+          "MaxActiveCount": null
+        }
+      }
+    }
+  ]
+}

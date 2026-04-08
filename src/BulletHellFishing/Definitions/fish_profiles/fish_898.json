@@ -1,0 +1,57 @@
+{
+  "FishKey": "fish:898",
+  "Match": {
+    "FishId": "898",
+    "QualifiedItemId": null,
+    "Aliases": [
+      "(O)898"
+    ]
+  },
+  "SuccessScore": 200,
+  "FailureScore": -70,
+  "Bpm": 151.0,
+  "BeatDivision": null,
+  "MusicTrack": null,
+  "MusicAsset": "Assets/Music/151_The_clown_dances_in_the_dark.ogg",
+  "MusicDelayMs": null,
+  "Preset": "night",
+  "SetupIds": [
+    "crimsonfish"
+  ],
+  "SpecialTriggers": [
+    {
+      "Id": "crimsonfish_mid_burst",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 100
+        }
+      ],
+      "SetupIds": [
+        "crimsonfish_burst"
+      ],
+      "RunMode": "once"
+    },
+    {
+      "Id": "crimsonfish_finish_pressure",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 70
+        }
+      ],
+      "SetupIds": [
+        "crimsonfish_finish"
+      ],
+      "RunMode": "loop"
+    }
+  ]
+}

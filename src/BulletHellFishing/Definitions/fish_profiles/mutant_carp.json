@@ -1,0 +1,58 @@
+{
+  "FishKey": "sdv:mutant_carp",
+  "Match": {
+    "FishId": "682",
+    "QualifiedItemId": "(O)682",
+    "Aliases": [
+      "Mutant Carp",
+      "(O)682"
+    ]
+  },
+  "SuccessScore": 200,
+  "FailureScore": -70,
+  "Bpm": 151.0,
+  "BeatDivision": null,
+  "MusicTrack": null,
+  "MusicAsset": "Assets/Music/151_The_clown_dances_in_the_dark.ogg",
+  "MusicDelayMs": null,
+  "Preset": "night",
+  "SetupIds": [
+    "mutant_carp"
+  ],
+  "SpecialTriggers": [
+    {
+      "Id": "mutant_carp_mid_burst",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 100
+        }
+      ],
+      "SetupIds": [
+        "mutant_carp_burst"
+      ],
+      "RunMode": "once"
+    },
+    {
+      "Id": "mutant_carp_finish_pressure",
+      "PointRatioGte": null,
+      "PointRatioLte": null,
+      "RemainingPointsLte": null,
+      "Conditions": [
+        {
+          "PointRatioGte": null,
+          "PointRatioLte": null,
+          "RemainingPointsLte": 70
+        }
+      ],
+      "SetupIds": [
+        "mutant_carp_finish"
+      ],
+      "RunMode": "loop"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>BulletHellFishing</AssemblyName>
+    <RootNamespace>BulletHellFishing</RootNamespace>
+    <ModZipPath>$(MSBuildThisFileDirectory)..\..\releases\</ModZipPath>
+    <IgnoreModFilePatterns>^[Aa]ssets(?:/|\\)[Mm]usic(?:/|\\).*\.ogg$, ^[Aa]ssets(?:/|\\)[Ii]nternal(?:/|\\).*</IgnoreModFilePatterns>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" ExcludeAssets="analyzers" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Definitions\**\*.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="i18n\**\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Assets\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Definitions\**\*.json">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+    </None>
+    <None Update="Assets\Music\**\*.ogg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+    </None>
+    <None Update="Tools\EncodeMusicAssets.ps1">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
+    </None>
+  </ItemGroup>
+
+  <Target Name="GenerateEncodedMusicAssets"
+          BeforeTargets="PrepareForBuild"
+          Condition="Exists('$(MSBuildThisFileDirectory)Tools\EncodeMusicAssets.ps1') and Exists('$(MSBuildThisFileDirectory)Assets\Music')">
+    <Exec Command='powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildThisFileDirectory)Tools\EncodeMusicAssets.ps1&quot; -MusicRoot &quot;$(MSBuildThisFileDirectory)Assets\Music&quot; -OutputRoot &quot;$(MSBuildThisFileDirectory)Assets\Music&quot;' />
+  </Target>
+</Project>
